@@ -8,7 +8,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "YOUR_EXISTING_APPLICATION_ID"
+        applicationId = "com.neelkanth.vfd"
         minSdk = 23
         targetSdk = 35
         versionCode = 1
